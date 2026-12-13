@@ -2,7 +2,7 @@
 
 A fast, modern anime discovery app built with React and the Kitsu API. Search thousands of anime titles, explore their details, and discover your next obsession.
 
-**Live Demo:**https://anime-verse11-five.vercel.app/
+**Live Demo:https://anime-verse11-five.vercel.app/
 
 ---
 
